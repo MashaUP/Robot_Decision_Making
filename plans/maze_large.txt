@@ -1,0 +1,18 @@
+# The large maze of OGBench, 9x12 blocks, from corner to corner: 15 moves at least.
+
+map
+############
+#S...#.....#
+#.##.#.#.#.#
+#......#...#
+#.####.###.#
+#..#.#.....#
+##.#.#.#.###
+#..#...#..G#
+############
+
+plan
+e e e s s
+e e s s
+e e s s
+e e

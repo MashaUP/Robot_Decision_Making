@@ -1,0 +1,19 @@
+# The room of the picture in the assignment (5x7, one box, a wall in the way).
+
+map
+....#..
+....#..
+.SB.#T.
+.......
+.......
+
+facing
+e
+
+plan
+turn_left_90 f turn_right_90 f      # to the north side of the box
+turn_right_90 f                     # one cell to the south, out of the way of the wall
+turn_right_90 f turn_left_90 f      # to its west side
+turn_left_90 f f f                  # three cells to the east, below the wall
+turn_right_90 f turn_left_90 f      # to its south side
+turn_left_90 f                      # one cell to the north: on its target

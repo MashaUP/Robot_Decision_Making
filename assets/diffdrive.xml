@@ -1,0 +1,50 @@
+<!-- The differential drive robot of the course notebook (MLHW2_2026_diffdrive.ipynb).
+     Bodies, contacts, motors and time step are the original ones; the lights are not. -->
+<mujoco model="diffdrive">
+  <compiler autolimits="true"/>
+  <option integrator="implicitfast" timestep="0.01"/>
+
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+    <quality shadowsize="4096"/>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.35 0.35 0.35" specular="0 0 0"/>
+    <map shadowclip="2"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="flat" rgb1="0.93 0.94 0.96" rgb2="0.93 0.94 0.96" width="64" height="64"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.3 0.3 0.4" rgb2="0.4 0.4 0.6" width="300" height="300" mark="edge" markrgb=".9 .9 .9"/>
+    <material name="grid_mat" texture="grid" texrepeat="1 1" texuniform="true"/>
+  </asset>
+
+  <worldbody>
+    <light directional="true" pos="0 0 5" dir="0.3 0.4 -1" diffuse=".5 .5 .5" specular="0 0 0"/>
+    <!-- The two planes of the notebook hold the robot. The third is only painted: it is half a
+         cell away, so that its lines are the borders of the cells. -->
+    <geom type="plane" size="10 10 0.1" rgba="0 0 0 0"/>
+    <geom name="floor" type="plane" size="10 10 0.1" rgba="0 0 0 0" condim="3" friction="1.0 0.001 0.001"/>
+    <geom name="grid" type="plane" pos="0.5 0.5 0" size="20 20 0.1" material="grid_mat" contype="0" conaffinity="0"/>
+
+    <body name="diffdrive" pos="0 0 0.1">
+      <joint type="free" name="root"/>
+      <geom type="box" pos="-0.1 0 0" size="0.2 0.14 0.05" rgba="0 0.9 0 1" density="1000"/>
+      <body name="left_wheel" pos="0 0.17 0">
+        <joint type="hinge" axis="0 1 0" name="left_wheel_joint"/>
+        <geom type="cylinder" size="0.1 0.02" rgba="0.1 0.1 0.1 1" density="500" zaxis="0 1 0"/>
+      </body>
+      <body name="right_wheel" pos="0 -0.17 0">
+        <joint type="hinge" axis="0 1 0" name="right_wheel_joint"/>
+        <geom type="cylinder" size="0.1 0.02" rgba="0.1 0.1 0.1 1" density="500" zaxis="0 1 0"/>
+      </body>
+      <body name="caster" pos="-0.15 0 -0.05">
+        <joint type="ball" name="caster_joint"/>
+        <geom type="sphere" size="0.05" rgba="0.5 0.5 0.5 1" density="200"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <velocity joint="left_wheel_joint" ctrlrange="-5 5" kv="1.0" name="left_velocity_actuator"/>
+    <velocity joint="right_wheel_joint" ctrlrange="-5 5" kv="1.0" name="right_velocity_actuator"/>
+  </actuator>
+</mujoco>

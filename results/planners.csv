@@ -1,0 +1,981 @@
+size,scenario,boxes,seed,model,configuration,outcome,cost,expanded,seconds,memory_mb,valid,cost_with_turns
+5,1,1,0,a,optimal,solved,12,17,0.019232,11.039,True,21
+5,1,1,0,a,blind,solved,12,147,0.015067,11.039,True,21
+5,1,1,0,a,satisficing,solved,12,13,0.029363,11.039,True,21
+5,1,1,0,b,optimal,solved,21,93,0.022493,11.039,True,
+5,1,1,0,b,blind,solved,21,639,0.019957,11.043,True,
+5,1,1,0,b,satisficing,solved,21,48,0.020576,11.043,True,
+5,1,1,0,b,moves first,solved,21,637,0.018559,11.043,True,
+5,1,1,1,a,optimal,solved,9,13,0.014142,11.043,True,12
+5,1,1,1,a,blind,solved,9,27,0.015528,10.91,True,12
+5,1,1,1,a,satisficing,solved,9,15,0.012317,11.039,True,14
+5,1,1,1,b,optimal,solved,12,19,0.014805,11.043,True,
+5,1,1,1,b,blind,solved,12,96,0.016668,10.91,True,
+5,1,1,1,b,satisficing,solved,12,49,0.018818,11.039,True,
+5,1,1,1,b,moves first,solved,12,105,0.016898,10.91,True,
+5,1,1,2,a,optimal,solved,7,12,0.013073,11.039,True,12
+5,1,1,2,a,blind,solved,7,23,0.014631,10.91,True,12
+5,1,1,2,a,satisficing,solved,7,12,0.01527,11.043,True,12
+5,1,1,2,b,optimal,solved,12,27,0.017436,11.039,True,
+5,1,1,2,b,blind,solved,12,84,0.016856,10.91,True,
+5,1,1,2,b,satisficing,solved,12,46,0.017049,11.043,True,
+5,1,1,2,b,moves first,solved,12,93,0.013353,10.91,True,
+5,1,1,3,a,optimal,solved,2,3,0.015029,11.039,True,5
+5,1,1,3,a,blind,solved,2,4,0.01652,11.039,True,5
+5,1,1,3,a,satisficing,solved,2,3,0.015951,11.039,True,5
+5,1,1,3,b,optimal,solved,5,6,0.018719,11.039,True,
+5,1,1,3,b,blind,solved,5,16,0.018896,11.043,True,
+5,1,1,3,b,satisficing,solved,5,6,0.020718,11.039,True,
+5,1,1,3,b,moves first,solved,5,19,0.016967,11.043,True,
+5,1,1,4,a,optimal,solved,4,6,0.023311,11.039,True,7
+5,1,1,4,a,blind,solved,4,23,0.02092,11.039,True,7
+5,1,1,4,a,satisficing,solved,12,15,0.017097,11.043,True,21
+5,1,1,4,b,optimal,solved,7,12,0.018073,11.043,True,
+5,1,1,4,b,blind,solved,7,62,0.020141,11.043,True,
+5,1,1,4,b,satisficing,solved,7,20,0.022792,11.039,True,
+5,1,1,4,b,moves first,solved,7,89,0.022223,11.043,True,
+5,1,1,5,a,optimal,solved,6,9,0.014052,11.043,True,9
+5,1,1,5,a,blind,solved,6,29,0.013172,10.91,True,9
+5,1,1,5,a,satisficing,solved,10,11,0.015963,11.043,True,17
+5,1,1,5,b,optimal,solved,9,16,0.018177,11.043,True,
+5,1,1,5,b,blind,solved,9,77,0.017823,10.91,True,
+5,1,1,5,b,satisficing,solved,17,35,0.018663,11.043,True,
+5,1,1,5,b,moves first,solved,9,123,0.016657,10.91,True,
+5,1,1,6,a,optimal,solved,2,3,0.019158,11.043,True,5
+5,1,1,6,a,blind,solved,2,6,0.019487,11.043,True,5
+5,1,1,6,a,satisficing,solved,2,3,0.020545,11.043,True,5
+5,1,1,6,b,optimal,solved,5,6,0.02156,11.039,True,
+5,1,1,6,b,blind,solved,5,22,0.020945,11.043,True,
+5,1,1,6,b,satisficing,solved,5,5,0.022712,11.043,True,
+5,1,1,6,b,moves first,solved,5,25,0.021305,11.043,True,
+5,1,1,7,a,optimal,solved,1,2,0.020288,11.039,True,2
+5,1,1,7,a,blind,solved,1,2,0.018839,11.039,True,2
+5,1,1,7,a,satisficing,solved,1,1,0.019929,11.043,True,2
+5,1,1,7,b,optimal,solved,2,3,0.020887,11.043,True,
+5,1,1,7,b,blind,solved,2,4,0.02131,11.043,True,
+5,1,1,7,b,satisficing,solved,2,3,0.021119,11.039,True,
+5,1,1,7,b,moves first,solved,2,5,0.021283,11.043,True,
+5,1,1,8,a,optimal,solved,2,3,0.012688,11.043,True,3
+5,1,1,8,a,blind,solved,2,3,0.013374,10.91,True,3
+5,1,1,8,a,satisficing,solved,2,2,0.015561,11.043,True,3
+5,1,1,8,b,optimal,solved,3,4,0.018385,11.043,True,
+5,1,1,8,b,blind,solved,3,9,0.012909,10.91,True,
+5,1,1,8,b,satisficing,solved,3,4,0.016336,11.039,True,
+5,1,1,8,b,moves first,solved,3,21,0.016577,10.91,True,
+5,1,1,9,a,optimal,solved,3,4,0.016605,11.043,True,6
+5,1,1,9,a,blind,solved,3,4,0.017781,11.039,True,6
+5,1,1,9,a,satisficing,solved,3,3,0.016591,11.039,True,6
+5,1,1,9,b,optimal,solved,6,7,0.018179,11.039,True,
+5,1,1,9,b,blind,solved,6,15,0.014366,11.039,True,
+5,1,1,9,b,satisficing,solved,6,8,0.015033,11.043,True,
+5,1,1,9,b,moves first,solved,6,18,0.01539,11.039,True,
+5,2,2,0,a,optimal,solved,15,79,0.015322,11.043,True,26
+5,2,2,0,a,blind,solved,15,272,0.017105,11.039,True,26
+5,2,2,0,a,satisficing,solved,15,138,0.025395,11.039,True,26
+5,2,2,0,b,optimal,solved,26,403,0.037549,11.043,True,
+5,2,2,0,b,blind,solved,26,1208,0.021111,11.039,True,
+5,2,2,0,b,satisficing,solved,36,263,0.01812,11.039,True,
+5,2,2,0,b,moves first,solved,26,1261,0.033419,11.039,True,
+5,2,2,1,a,optimal,solved,9,135,0.035099,11.039,True,15
+5,2,2,1,a,blind,solved,9,560,0.026969,11.039,True,15
+5,2,2,1,a,satisficing,solved,9,80,0.028012,11.039,True,15
+5,2,2,1,b,optimal,solved,15,410,0.027144,11.043,True,
+5,2,2,1,b,blind,solved,15,1882,0.025834,11.043,True,
+5,2,2,1,b,satisficing,solved,16,604,0.036251,11.172,True,
+5,2,2,1,b,moves first,solved,15,2915,0.028645,11.043,True,
+5,2,2,2,a,optimal,solved,11,137,0.028717,11.039,True,19
+5,2,2,2,a,blind,solved,11,719,0.03203,11.039,True,19
+5,2,2,2,a,satisficing,solved,11,157,0.021227,11.039,True,19
+5,2,2,2,b,optimal,solved,19,595,0.038234,11.039,True,
+5,2,2,2,b,blind,solved,19,2630,0.025289,11.043,True,
+5,2,2,2,b,satisficing,solved,19,395,0.024092,11.039,True,
+5,2,2,2,b,moves first,solved,19,3143,0.024712,11.043,True,
+5,2,2,3,a,optimal,solved,18,332,0.028543,11.039,True,28
+5,2,2,3,a,blind,solved,18,1210,0.020675,11.043,True,28
+5,2,2,3,a,satisficing,solved,18,274,0.022391,11.039,True,28
+5,2,2,3,b,optimal,solved,28,1462,0.060918,11.051,True,
+5,2,2,3,b,blind,solved,28,5033,0.038264,11.227,True,
+5,2,2,3,b,satisficing,solved,45,1687,0.032021,11.168,True,
+5,2,2,3,b,moves first,solved,28,5466,0.03123,11.172,True,
+5,2,2,4,a,optimal,solved,11,226,0.023939,11.039,True,19
+5,2,2,4,a,blind,solved,11,1273,0.023214,11.039,True,19
+5,2,2,4,a,satisficing,solved,11,356,0.022065,11.039,True,20
+5,2,2,4,b,optimal,solved,19,923,0.058109,11.043,True,
+5,2,2,4,b,blind,solved,19,4224,0.035137,11.223,True,
+5,2,2,4,b,satisficing,solved,19,1424,0.041778,11.172,True,
+5,2,2,4,b,moves first,solved,19,5331,0.037161,11.223,True,
+5,2,2,5,a,optimal,solved,5,10,0.032089,11.039,True,8
+5,2,2,5,a,blind,solved,5,35,0.021063,10.91,True,8
+5,2,2,5,a,satisficing,solved,5,50,0.021884,11.039,True,8
+5,2,2,5,b,optimal,solved,8,26,0.014337,11.039,True,
+5,2,2,5,b,blind,solved,8,99,0.013721,11.039,True,
+5,2,2,5,b,satisficing,solved,14,34,0.01619,11.039,True,
+5,2,2,5,b,moves first,solved,8,141,0.01876,11.039,True,
+5,2,2,6,a,optimal,solved,16,140,0.017986,11.039,True,31
+5,2,2,6,a,blind,solved,16,511,0.016496,11.043,True,31
+5,2,2,6,a,satisficing,solved,16,64,0.016826,11.043,True,31
+5,2,2,6,b,optimal,solved,29,819,0.033322,11.043,True,
+5,2,2,6,b,blind,solved,29,2681,0.024987,11.039,True,
+5,2,2,6,b,satisficing,solved,31,321,0.019377,11.039,True,
+5,2,2,6,b,moves first,solved,31,2478,0.02143,11.039,True,
+5,2,2,7,a,optimal,solved,11,79,0.020576,11.039,True,20
+5,2,2,7,a,blind,solved,11,367,0.020579,11.039,True,20
+5,2,2,7,a,satisficing,solved,13,281,0.022303,11.039,True,21
+5,2,2,7,b,optimal,solved,20,611,0.038993,11.039,True,
+5,2,2,7,b,blind,solved,20,2167,0.024479,11.043,True,
+5,2,2,7,b,satisficing,solved,24,1046,0.026465,11.172,True,
+5,2,2,7,b,moves first,solved,20,1938,0.025703,11.043,True,
+5,2,2,8,a,optimal,solved,21,2019,0.065545,11.172,True,34
+5,2,2,8,a,blind,solved,21,4932,0.027347,11.219,True,34
+5,2,2,8,a,satisficing,solved,25,259,0.054237,11.039,True,42
+5,2,2,8,b,optimal,solved,32,6016,0.21,11.309,True,
+5,2,2,8,b,blind,solved,32,17531,0.038069,11.793,True,
+5,2,2,8,b,satisficing,solved,34,936,0.047172,11.168,True,
+5,2,2,8,b,moves first,solved,32,20045,0.051349,11.789,True,
+5,2,2,9,a,optimal,solved,12,112,0.036372,11.043,True,23
+5,2,2,9,a,blind,solved,12,481,0.030144,11.039,True,23
+5,2,2,9,a,satisficing,solved,12,101,0.035631,11.039,True,23
+5,2,2,9,b,optimal,solved,23,614,0.03228,11.043,True,
+5,2,2,9,b,blind,solved,23,1923,0.021864,11.039,True,
+5,2,2,9,b,satisficing,solved,23,431,0.02066,11.039,True,
+5,2,2,9,b,moves first,solved,23,2015,0.041043,11.039,True,
+5,3,2,0,a,optimal,solved,22,364,0.046262,11.039,True,38
+5,3,2,0,a,blind,solved,22,1298,0.028083,11.043,True,38
+5,3,2,0,a,satisficing,solved,24,216,0.038733,11.039,True,41
+5,3,2,0,b,optimal,solved,38,1879,0.10035,11.039,True,
+5,3,2,0,b,blind,solved,38,5375,0.028438,11.219,True,
+5,3,2,0,b,satisficing,solved,49,965,0.0494,11.172,True,
+5,3,2,0,b,moves first,solved,38,5421,0.028924,11.168,True,
+5,3,2,1,a,optimal,solved,17,30,0.013653,11.039,True,25
+5,3,2,1,a,blind,solved,17,106,0.013543,10.91,True,25
+5,3,2,1,a,satisficing,solved,17,20,0.011431,11.039,True,25
+5,3,2,1,b,optimal,solved,25,113,0.015234,11.043,True,
+5,3,2,1,b,blind,solved,25,399,0.017316,10.91,True,
+5,3,2,1,b,satisficing,solved,36,174,0.022305,11.043,True,
+5,3,2,1,b,moves first,solved,25,503,0.018049,11.043,True,
+5,3,2,2,a,optimal,solved,10,26,0.021901,11.055,True,16
+5,3,2,2,a,blind,solved,10,343,0.020126,11.043,True,16
+5,3,2,2,a,satisficing,solved,16,30,0.022293,11.039,True,29
+5,3,2,2,b,optimal,solved,16,104,0.028301,11.039,True,
+5,3,2,2,b,blind,solved,16,989,0.031036,11.039,True,
+5,3,2,2,b,satisficing,solved,16,89,0.022686,11.043,True,
+5,3,2,2,b,moves first,solved,16,1567,0.024993,11.039,True,
+5,3,2,3,a,optimal,solved,23,175,0.015471,11.039,True,39
+5,3,2,3,a,blind,solved,23,615,0.01304,11.043,True,39
+5,3,2,3,a,satisficing,solved,23,117,0.013356,11.039,True,39
+5,3,2,3,b,optimal,solved,39,725,0.027837,11.043,True,
+5,3,2,3,b,blind,solved,39,2299,0.022398,11.039,True,
+5,3,2,3,b,satisficing,solved,41,407,0.021233,11.039,True,
+5,3,2,3,b,moves first,solved,39,2489,0.023283,11.039,True,
+5,3,2,4,a,optimal,solved,11,36,0.017915,11.039,True,17
+5,3,2,4,a,blind,solved,11,521,0.021633,11.039,True,17
+5,3,2,4,a,satisficing,solved,13,95,0.019303,11.039,True,25
+5,3,2,4,b,optimal,solved,17,152,0.030057,11.055,True,
+5,3,2,4,b,blind,solved,17,1907,0.024021,11.043,True,
+5,3,2,4,b,satisficing,solved,17,64,0.02047,11.039,True,
+5,3,2,4,b,moves first,solved,17,3097,0.027781,11.172,True,
+5,3,2,5,a,optimal,solved,8,9,0.016421,11.043,True,15
+5,3,2,5,a,blind,solved,8,24,0.015809,10.91,True,15
+5,3,2,5,a,satisficing,solved,8,8,0.018988,11.039,True,15
+5,3,2,5,b,optimal,solved,15,31,0.01809,11.043,True,
+5,3,2,5,b,blind,solved,15,110,0.022949,10.91,True,
+5,3,2,5,b,satisficing,solved,15,42,0.019377,11.039,True,
+5,3,2,5,b,moves first,solved,15,114,0.020524,11.039,True,
+5,3,2,6,a,optimal,solved,10,34,0.023486,11.055,True,19
+5,3,2,6,a,blind,solved,10,470,0.019751,11.039,True,17
+5,3,2,6,a,satisficing,solved,10,22,0.016631,11.043,True,19
+5,3,2,6,b,optimal,solved,17,148,0.023518,11.039,True,
+5,3,2,6,b,blind,solved,17,1316,0.02366,11.043,True,
+5,3,2,6,b,satisficing,solved,19,45,0.026491,11.039,True,
+5,3,2,6,b,moves first,solved,17,2033,0.026605,11.043,True,
+5,3,2,7,a,optimal,solved,7,9,0.018516,11.039,True,12
+5,3,2,7,a,blind,solved,7,37,0.019015,11.039,True,12
+5,3,2,7,a,satisficing,solved,7,8,0.018022,11.039,True,12
+5,3,2,7,b,optimal,solved,12,30,0.02122,11.039,True,
+5,3,2,7,b,blind,solved,12,161,0.01831,11.043,True,
+5,3,2,7,b,satisficing,solved,14,19,0.021044,11.039,True,
+5,3,2,7,b,moves first,solved,12,199,0.02172,11.043,True,
+5,3,2,8,a,optimal,solved,13,30,0.018535,11.039,True,24
+5,3,2,8,a,blind,solved,13,534,0.016076,11.039,True,22
+5,3,2,8,a,satisficing,solved,15,569,0.01888,11.168,True,29
+5,3,2,8,b,optimal,solved,22,270,0.033139,11.039,True,
+5,3,2,8,b,blind,solved,22,2859,0.02555,11.043,True,
+5,3,2,8,b,satisficing,solved,25,1459,0.032636,11.172,True,
+5,3,2,8,b,moves first,solved,22,3351,0.02714,11.043,True,
+5,3,2,9,a,optimal,solved,9,29,0.018041,11.039,True,17
+5,3,2,9,a,blind,solved,9,333,0.020927,11.039,True,17
+5,3,2,9,a,satisficing,solved,16,39,0.019661,11.039,True,32
+5,3,2,9,b,optimal,solved,17,146,0.026187,11.039,True,
+5,3,2,9,b,blind,solved,17,1353,0.023226,11.039,True,
+5,3,2,9,b,satisficing,solved,30,121,0.02254,11.039,True,
+5,3,2,9,b,moves first,solved,17,1496,0.023402,11.039,True,
+5,3,3,0,a,optimal,solved,17,991,0.066921,11.039,True,27
+5,3,3,0,a,blind,solved,17,18958,0.052356,11.785,True,26
+5,3,3,0,a,satisficing,solved,34,135,0.021355,11.039,True,60
+5,3,3,0,b,optimal,solved,26,2553,0.15653,11.176,True,
+5,3,3,0,b,blind,solved,26,38981,0.083347,12.633,True,
+5,3,3,0,b,satisficing,solved,33,137,0.023056,11.172,True,
+5,3,3,0,b,moves first,solved,26,79025,0.15217,13.887,True,
+5,3,3,1,a,optimal,solved,21,1282,0.077665,11.172,True,39
+5,3,3,1,a,blind,solved,21,17006,0.057149,11.773,True,39
+5,3,3,1,a,satisficing,solved,33,8215,0.080355,11.891,True,53
+5,3,3,1,b,optimal,solved,39,13931,0.70797,11.844,True,
+5,3,3,1,b,blind,solved,39,75513,0.14227,13.961,True,
+5,3,3,1,b,satisficing,solved,53,19394,0.15863,12.961,True,
+5,3,3,1,b,moves first,solved,39,74376,0.13499,13.934,True,
+5,3,3,2,a,optimal,solved,12,99,0.018416,11.039,True,24
+5,3,3,2,a,blind,solved,12,1252,0.017823,11.039,True,24
+5,3,3,2,a,satisficing,solved,12,39,0.021603,11.039,True,24
+5,3,3,2,b,optimal,solved,22,806,0.058514,11.055,True,
+5,3,3,2,b,blind,solved,22,6110,0.032046,11.426,True,
+5,3,3,2,b,satisficing,solved,22,163,0.023037,11.039,True,
+5,3,3,2,b,moves first,solved,22,7049,0.034183,11.305,True,
+5,3,3,3,a,optimal,solved,27,7641,0.31954,11.473,True,49
+5,3,3,3,a,blind,solved,27,26948,0.064446,11.883,True,49
+5,3,3,3,a,satisficing,solved,44,1478,0.030548,11.168,True,76
+5,3,3,3,b,optimal,solved,46,52341,2.3194,12.98,True,
+5,3,3,3,b,blind,solved,46,109669,0.1838,14.613,True,
+5,3,3,3,b,satisficing,solved,80,918,0.028196,11.168,True,
+5,3,3,3,b,moves first,solved,47,110736,0.1866,14.617,True,
+5,3,3,4,a,optimal,solved,12,22,0.023162,11.055,True,23
+5,3,3,4,a,blind,solved,12,1636,0.024116,11.039,True,23
+5,3,3,4,a,satisficing,solved,12,16,0.030001,11.043,True,23
+5,3,3,4,b,optimal,solved,22,291,0.041212,11.039,True,
+5,3,3,4,b,blind,solved,22,8870,0.038426,11.418,True,
+5,3,3,4,b,satisficing,solved,23,61,0.022809,11.168,True,
+5,3,3,4,b,moves first,solved,23,9867,0.038873,11.418,True,
+5,3,3,5,a,optimal,solved,14,66,0.026328,11.055,True,25
+5,3,3,5,a,blind,solved,14,10674,0.042495,11.793,True,25
+5,3,3,5,a,satisficing,solved,20,36,0.022973,11.043,True,36
+5,3,3,5,b,optimal,solved,24,1015,0.098682,11.168,True,
+5,3,3,5,b,blind,solved,24,35840,0.088679,12.613,True,
+5,3,3,5,b,satisficing,solved,27,90,0.02503,11.168,True,
+5,3,3,5,b,moves first,solved,25,45604,0.10451,12.766,True,
+5,3,3,6,a,optimal,solved,12,36,0.028003,11.039,True,20
+5,3,3,6,a,blind,solved,12,1047,0.030337,11.043,True,20
+5,3,3,6,a,satisficing,solved,16,506,0.024182,11.172,True,27
+5,3,3,6,b,optimal,solved,20,259,0.035518,11.043,True,
+5,3,3,6,b,blind,solved,20,4155,0.029246,11.172,True,
+5,3,3,6,b,satisficing,solved,46,490,0.028607,11.172,True,
+5,3,3,6,b,moves first,solved,20,6290,0.033518,11.301,True,
+5,3,3,7,a,optimal,solved,10,43,0.022108,11.039,True,18
+5,3,3,7,a,blind,solved,10,904,0.028248,11.039,True,18
+5,3,3,7,a,satisficing,solved,11,17,0.025133,11.039,True,18
+5,3,3,7,b,optimal,solved,18,336,0.037707,11.039,True,
+5,3,3,7,b,blind,solved,18,5609,0.031835,11.41,True,
+5,3,3,7,b,satisficing,solved,19,45,0.022258,11.039,True,
+5,3,3,7,b,moves first,solved,18,5826,0.031075,11.227,True,
+5,3,3,8,a,optimal,solved,15,79,0.028004,11.055,True,26
+5,3,3,8,a,blind,solved,15,9427,0.041552,11.434,True,26
+5,3,3,8,a,satisficing,solved,24,88,0.021929,11.043,True,42
+5,3,3,8,b,optimal,solved,26,1372,0.11803,11.168,True,
+5,3,3,8,b,blind,solved,26,38601,0.069257,12.637,True,
+5,3,3,8,b,satisficing,solved,54,233,0.019774,11.168,True,
+5,3,3,8,b,moves first,solved,26,45688,0.076933,12.785,True,
+5,3,3,9,a,optimal,solved,17,180,0.030973,11.051,True,29
+5,3,3,9,a,blind,solved,17,11338,0.041977,11.75,True,31
+5,3,3,9,a,satisficing,solved,33,75,0.022643,11.039,True,57
+5,3,3,9,b,optimal,solved,29,2451,0.14103,11.199,True,
+5,3,3,9,b,blind,solved,29,49300,0.08338,13.828,True,
+5,3,3,9,b,satisficing,solved,38,155,0.019565,11.168,True,
+5,3,3,9,b,moves first,solved,29,61069,0.09638,13.836,True,
+10,1,1,0,a,optimal,solved,18,51,0.044311,11.312,True,29
+10,1,1,0,a,blind,solved,18,235,0.050243,11.168,True,29
+10,1,1,0,a,satisficing,solved,34,107,0.053101,11.301,True,58
+10,1,1,0,b,optimal,solved,27,268,0.1018,11.301,True,
+10,1,1,0,b,blind,solved,27,837,0.054319,11.168,True,
+10,1,1,0,b,satisficing,solved,56,479,0.061757,11.297,True,
+10,1,1,0,b,moves first,solved,27,976,0.056202,11.168,True,
+10,1,1,1,a,optimal,solved,13,22,0.047307,11.297,True,22
+10,1,1,1,a,blind,solved,13,102,0.043709,11.168,True,22
+10,1,1,1,a,satisficing,solved,13,15,0.056315,11.312,True,21
+10,1,1,1,b,optimal,solved,19,120,0.062631,11.297,True,
+10,1,1,1,b,blind,solved,19,424,0.058745,11.168,True,
+10,1,1,1,b,satisficing,solved,19,37,0.067977,11.453,True,
+10,1,1,1,b,moves first,solved,19,450,0.061111,11.168,True,
+10,1,1,2,a,optimal,solved,13,21,0.05902,11.301,True,18
+10,1,1,2,a,blind,solved,13,192,0.056999,11.172,True,18
+10,1,1,2,a,satisficing,solved,13,29,0.05934,11.316,True,18
+10,1,1,2,b,optimal,solved,18,70,0.082852,11.426,True,
+10,1,1,2,b,blind,solved,18,650,0.062175,11.301,True,
+10,1,1,2,b,satisficing,solved,18,98,0.064382,11.453,True,
+10,1,1,2,b,moves first,solved,18,872,0.063533,11.301,True,
+10,1,1,3,a,optimal,solved,15,16,0.059266,11.297,True,23
+10,1,1,3,a,blind,solved,15,131,0.054797,11.168,True,23
+10,1,1,3,a,satisficing,solved,15,1012,0.07517,11.441,True,25
+10,1,1,3,b,optimal,solved,23,70,0.087981,11.297,True,
+10,1,1,3,b,blind,solved,23,578,0.047733,11.297,True,
+10,1,1,3,b,satisficing,solved,23,48,0.06164,11.453,True,
+10,1,1,3,b,moves first,solved,23,627,0.060773,11.297,True,
+10,1,1,4,a,optimal,solved,18,39,0.055254,11.301,True,29
+10,1,1,4,a,blind,solved,18,295,0.05204,11.168,True,29
+10,1,1,4,a,satisficing,solved,28,48,0.04543,11.301,True,47
+10,1,1,4,b,optimal,solved,27,190,0.081446,11.305,True,
+10,1,1,4,b,blind,solved,27,1353,0.050042,11.168,True,
+10,1,1,4,b,satisficing,solved,27,95,0.051505,11.426,True,
+10,1,1,4,b,moves first,solved,27,1385,0.049655,11.168,True,
+10,1,1,5,a,optimal,solved,14,36,0.065174,11.301,True,23
+10,1,1,5,a,blind,solved,14,421,0.05769,11.172,True,23
+10,1,1,5,a,satisficing,solved,16,21,0.054122,11.316,True,27
+10,1,1,5,b,optimal,solved,23,217,0.10772,11.43,True,
+10,1,1,5,b,blind,solved,23,2578,0.063393,11.301,True,
+10,1,1,5,b,satisficing,solved,23,63,0.061411,11.332,True,
+10,1,1,5,b,moves first,solved,23,2227,0.065305,11.301,True,
+10,1,1,6,a,optimal,solved,11,12,0.060828,11.344,True,20
+10,1,1,6,a,blind,solved,11,176,0.05335,11.168,True,20
+10,1,1,6,a,satisficing,solved,11,12,0.063984,11.426,True,20
+10,1,1,6,b,optimal,solved,16,26,0.077423,11.48,True,
+10,1,1,6,b,blind,solved,16,687,0.070006,11.305,True,
+10,1,1,6,b,satisficing,solved,20,47,0.068957,11.426,True,
+10,1,1,6,b,moves first,solved,16,909,0.059022,11.305,True,
+10,1,1,7,a,optimal,solved,18,47,0.038852,11.168,True,31
+10,1,1,7,a,blind,solved,18,561,0.03439,11.039,True,31
+10,1,1,7,a,satisficing,solved,18,30,0.036349,11.168,True,29
+10,1,1,7,b,optimal,solved,29,254,0.064458,11.168,True,
+10,1,1,7,b,blind,solved,29,2333,0.040378,11.168,True,
+10,1,1,7,b,satisficing,solved,31,79,0.037561,11.168,True,
+10,1,1,7,b,moves first,solved,29,2472,0.041751,11.172,True,
+10,1,1,8,a,optimal,solved,8,9,0.054257,11.297,True,14
+10,1,1,8,a,blind,solved,8,87,0.055836,11.168,True,14
+10,1,1,8,a,satisficing,solved,8,9,0.056874,11.312,True,14
+10,1,1,8,b,optimal,solved,14,53,0.07026,11.297,True,
+10,1,1,8,b,blind,solved,14,406,0.056701,11.168,True,
+10,1,1,8,b,satisficing,solved,16,27,0.053168,11.449,True,
+10,1,1,8,b,moves first,solved,14,410,0.059207,11.168,True,
+10,1,1,9,a,optimal,solved,15,16,0.058562,11.301,True,23
+10,1,1,9,a,blind,solved,15,138,0.049811,11.168,True,23
+10,1,1,9,a,satisficing,solved,15,56,0.045005,11.305,True,23
+10,1,1,9,b,optimal,solved,21,41,0.05405,11.297,True,
+10,1,1,9,b,blind,solved,21,502,0.045513,11.168,True,
+10,1,1,9,b,satisficing,solved,21,50,0.047031,11.305,True,
+10,1,1,9,b,moves first,solved,21,562,0.047786,11.168,True,
+10,2,2,0,a,optimal,solved,23,189,0.057599,11.301,True,36
+10,2,2,0,a,blind,solved,23,1314,0.044334,11.168,True,32
+10,2,2,0,a,satisficing,solved,55,189,0.049647,11.305,True,81
+10,2,2,0,b,optimal,solved,32,630,0.13689,11.301,True,
+10,2,2,0,b,blind,solved,32,4347,0.064548,11.297,True,
+10,2,2,0,b,satisficing,solved,141,5357,0.11049,12.004,True,
+10,2,2,0,b,moves first,solved,32,7317,0.06449,11.605,True,
+10,2,2,1,a,optimal,solved,25,2009,0.31702,11.336,True,43
+10,2,2,1,a,blind,solved,25,14913,0.082876,12.035,True,43
+10,2,2,1,a,satisficing,solved,27,1498,0.066006,11.43,True,47
+10,2,2,1,b,optimal,solved,41,14076,2.1227,12.172,True,
+10,2,2,1,b,blind,solved,41,81776,0.19258,15.102,True,
+10,2,2,1,b,satisficing,solved,63,1318,0.078079,11.43,True,
+10,2,2,1,b,moves first,solved,41,71225,0.18971,14.711,True,
+10,2,2,2,a,optimal,solved,24,3935,0.6102,11.52,True,39
+10,2,2,2,a,blind,solved,24,24640,0.10366,12.855,True,37
+10,2,2,2,a,satisficing,solved,56,4950,0.10345,11.844,True,83
+10,2,2,2,b,optimal,solved,37,24574,3.6846,12.996,True,
+10,2,2,2,b,blind,solved,37,132767,0.26375,18.059,True,
+10,2,2,2,b,satisficing,solved,47,10150,0.17223,12.539,True,
+10,2,2,2,b,moves first,solved,37,135792,0.30941,17.762,True,
+10,2,2,3,a,optimal,solved,18,527,0.059294,11.168,True,30
+10,2,2,3,a,blind,solved,18,2220,0.03844,11.172,True,30
+10,2,2,3,a,satisficing,solved,18,78,0.037518,11.172,True,30
+10,2,2,3,b,optimal,solved,28,2647,0.26018,11.305,True,
+10,2,2,3,b,blind,solved,28,9952,0.06303,11.555,True,
+10,2,2,3,b,satisficing,solved,30,2491,0.072819,11.555,True,
+10,2,2,3,b,moves first,solved,28,10292,0.063178,11.562,True,
+10,2,2,4,a,optimal,solved,26,2643,0.39142,11.504,True,40
+10,2,2,4,a,blind,solved,26,24906,0.099651,12.84,True,42
+10,2,2,4,a,satisficing,solved,40,3697,0.090336,11.695,True,59
+10,2,2,4,b,optimal,solved,40,19138,2.9219,12.289,True,
+10,2,2,4,b,blind,solved,40,133531,0.31384,18.055,True,
+10,2,2,4,b,satisficing,solved,56,8771,0.13392,12.371,True,
+10,2,2,4,b,moves first,solved,40,137586,0.29933,17.828,True,
+10,2,2,5,a,optimal,solved,21,166,0.081905,11.309,True,38
+10,2,2,5,a,blind,solved,21,910,0.06085,11.168,True,38
+10,2,2,5,a,satisficing,solved,39,8799,0.16406,12.508,True,66
+10,2,2,5,b,optimal,solved,32,1148,0.23796,11.445,True,
+10,2,2,5,b,blind,solved,32,6372,0.077042,11.672,True,
+10,2,2,5,b,satisficing,solved,76,4454,0.1268,11.961,True,
+10,2,2,5,b,moves first,solved,32,5290,0.073635,11.445,True,
+10,2,2,6,a,optimal,solved,37,4525,0.69028,11.508,True,55
+10,2,2,6,a,blind,solved,37,37861,0.11576,12.992,True,55
+10,2,2,6,a,satisficing,solved,69,4352,0.094879,11.824,True,107
+10,2,2,6,b,optimal,solved,55,26033,4.0546,12.949,True,
+10,2,2,6,b,blind,solved,55,153433,0.29915,18.266,True,
+10,2,2,6,b,satisficing,solved,67,5100,0.12057,11.812,True,
+10,2,2,6,b,moves first,solved,55,164374,0.3646,18.422,True,
+10,2,2,7,a,optimal,solved,26,892,0.16461,11.328,True,42
+10,2,2,7,a,blind,solved,26,5608,0.059704,11.438,True,42
+10,2,2,7,a,satisficing,solved,32,4625,0.10255,11.82,True,52
+10,2,2,7,b,optimal,solved,40,4496,0.69656,11.512,True,
+10,2,2,7,b,blind,solved,40,24292,0.096652,12.277,True,
+10,2,2,7,b,satisficing,solved,52,11744,0.19293,12.73,True,
+10,2,2,7,b,moves first,solved,40,25701,0.09785,12.293,True,
+10,2,2,8,a,optimal,solved,31,10224,1.626,11.898,True,47
+10,2,2,8,a,blind,solved,31,54592,0.16614,14.441,True,50
+10,2,2,8,a,satisficing,solved,47,8438,0.14802,12.406,True,69
+10,2,2,8,b,optimal,solved,45,45356,7.6129,13.555,True,
+10,2,2,8,b,blind,solved,45,220871,0.47547,24.344,True,
+10,2,2,8,b,satisficing,solved,98,14455,0.25027,13.242,True,
+10,2,2,8,b,moves first,solved,45,249715,0.531,24.18,True,
+10,2,2,9,a,optimal,solved,18,4153,0.76428,11.57,True,29
+10,2,2,9,a,blind,solved,18,30596,0.11635,12.965,True,27
+10,2,2,9,a,satisficing,solved,20,1963,0.066831,11.582,True,31
+10,2,2,9,b,optimal,solved,27,12223,2.1238,12.188,True,
+10,2,2,9,b,blind,solved,27,89244,0.24137,15.617,True,
+10,2,2,9,b,satisficing,solved,47,6578,0.13243,12.078,True,
+10,2,2,9,b,moves first,solved,27,145849,0.33111,18.203,True,
+10,2,3,0,a,optimal,solved,24,27385,6.706,13.492,True,44
+10,2,3,0,a,blind,solved,24,684964,1.6273,62.992,True,42
+10,2,3,0,a,satisficing,solved,42,9223,0.16463,12.711,True,74
+10,2,3,0,b,optimal,time,,,0.06,19.145,,
+10,2,3,0,b,blind,solved,41,4988425,11.14,260.92,True,
+10,2,3,0,b,satisficing,solved,74,11843,0.17646,12.879,True,
+10,2,3,0,b,moves first,solved,41,3871558,9.2858,212.83,True,
+10,2,3,1,a,optimal,solved,30,126214,23.429,19.594,True,52
+10,2,3,1,a,blind,solved,30,1501609,3.2106,112.81,True,54
+10,2,3,1,a,satisficing,solved,70,11553,0.14683,12.898,True,129
+10,2,3,1,b,optimal,time,,,0.044,19.145,,
+10,2,3,1,b,blind,solved,48,7620864,16.428,404.99,True,
+10,2,3,1,b,satisficing,solved,146,11488,0.20138,12.812,True,
+10,2,3,1,b,moves first,solved,48,6983766,16.268,405.96,True,
+10,2,3,2,a,optimal,solved,29,23980,5.1654,13.129,True,50
+10,2,3,2,a,blind,solved,29,614436,1.3985,44.625,True,50
+10,2,3,2,a,satisficing,solved,69,12495,0.18002,13.141,True,114
+10,2,3,2,b,optimal,time,,,0.072,18.508,,
+10,2,3,2,b,blind,solved,49,5283564,11.402,264.25,True,
+10,2,3,2,b,satisficing,solved,131,14916,0.28311,13.285,True,
+10,2,3,2,b,moves first,solved,50,3684369,8.0872,212.79,True,
+10,2,3,3,a,optimal,solved,42,112044,14.333,18.23,True,67
+10,2,3,3,a,blind,solved,42,1056831,2.0311,63.867,True,67
+10,2,3,3,a,satisficing,solved,66,8052,0.13583,12.352,True,109
+10,2,3,3,b,optimal,time,,,0.057,24.387,,
+10,2,3,3,b,blind,solved,65,4320588,8.6209,219.04,True,
+10,2,3,3,b,satisficing,solved,169,43909,0.43037,16.043,True,
+10,2,3,3,b,moves first,solved,65,4644151,9.5501,224.69,True,
+10,2,3,4,a,optimal,solved,32,28090,4.414,13.219,True,52
+10,2,3,4,a,blind,solved,32,335952,0.72698,28.219,True,48
+10,2,3,4,a,satisficing,solved,98,10316,0.16788,12.699,True,159
+10,2,3,4,b,optimal,solved,48,139275,23.253,18.758,True,
+10,2,3,4,b,blind,solved,48,1368031,2.9076,76.609,True,
+10,2,3,4,b,satisficing,solved,81,12012,0.2055,12.762,True,
+10,2,3,4,b,moves first,solved,48,1660064,3.2535,114.15,True,
+10,2,3,5,a,optimal,solved,24,9950,2.2309,12.305,True,38
+10,2,3,5,a,blind,solved,24,184703,0.49059,25.324,True,38
+10,2,3,5,a,satisficing,solved,76,20107,0.30449,14.148,True,143
+10,2,3,5,b,optimal,solved,38,55299,11.331,15.078,True,
+10,2,3,5,b,blind,solved,38,752513,1.6745,63.836,True,
+10,2,3,5,b,satisficing,solved,41,23079,0.37654,14.328,True,
+10,2,3,5,b,moves first,solved,38,985235,1.8322,66.449,True,
+10,2,3,6,a,optimal,solved,23,12042,2.7,12.211,True,38
+10,2,3,6,a,blind,solved,23,258435,0.5415,26.234,True,41
+10,2,3,6,a,satisficing,solved,27,7297,0.12351,12.336,True,47
+10,2,3,6,b,optimal,solved,34,38806,7.9229,13.77,True,
+10,2,3,6,b,blind,solved,34,709685,1.6242,64.547,True,
+10,2,3,6,b,satisficing,solved,41,8443,0.17744,12.523,True,
+10,2,3,6,b,moves first,solved,34,1268065,2.6072,77.129,True,
+10,2,3,7,a,optimal,solved,32,30387,4.9045,13.129,True,53
+10,2,3,7,a,blind,solved,32,523572,1.064,38.328,True,53
+10,2,3,7,a,satisficing,solved,40,7191,0.12067,12.348,True,69
+10,2,3,7,b,optimal,time,,,0.043,19.898,,
+10,2,3,7,b,blind,solved,53,3157224,5.9702,150.48,True,
+10,2,3,7,b,satisficing,solved,81,21004,0.23462,13.535,True,
+10,2,3,7,b,moves first,solved,53,2714907,5.5551,132.56,True,
+10,2,3,8,a,optimal,solved,20,4328,1.0955,11.785,True,37
+10,2,3,8,a,blind,solved,20,148471,0.37602,19.645,True,35
+10,2,3,8,a,satisficing,solved,38,7445,0.15278,12.332,True,64
+10,2,3,8,b,optimal,solved,35,56912,13.971,14.75,True,
+10,2,3,8,b,blind,solved,35,726687,1.5611,62.109,True,
+10,2,3,8,b,satisficing,solved,40,8514,0.19237,12.496,True,
+10,2,3,8,b,moves first,solved,35,698812,1.5345,44.504,True,
+10,2,3,9,a,optimal,solved,44,8095,0.50447,11.602,True,69
+10,2,3,9,a,blind,solved,44,32640,0.076006,12.633,True,69
+10,2,3,9,a,satisficing,solved,46,973,0.039524,11.168,True,71
+10,2,3,9,b,optimal,solved,65,31654,2.1709,12.766,True,
+10,2,3,9,b,blind,solved,65,121384,0.22345,17.117,True,
+10,2,3,9,b,satisficing,solved,69,9819,0.12641,12.242,True,
+10,2,3,9,b,moves first,solved,65,132154,0.24624,17.141,True,
+10,3,2,0,a,optimal,solved,18,40,0.059888,11.203,True,26
+10,3,2,0,a,blind,solved,18,2887,0.058783,11.301,True,26
+10,3,2,0,a,satisficing,solved,28,138,0.047893,11.301,True,42
+10,3,2,0,b,optimal,solved,26,236,0.11297,11.297,True,
+10,3,2,0,b,blind,solved,26,11326,0.062085,11.617,True,
+10,3,2,0,b,satisficing,solved,26,165,0.060524,11.301,True,
+10,3,2,0,b,moves first,solved,26,12830,0.080301,11.742,True,
+10,3,2,1,a,optimal,solved,18,108,0.081435,11.297,True,25
+10,3,2,1,a,blind,solved,18,13399,0.095091,12.043,True,25
+10,3,2,1,a,satisficing,solved,20,32,0.05366,11.301,True,32
+10,3,2,1,b,optimal,solved,25,530,0.19563,11.301,True,
+10,3,2,1,b,blind,solved,25,32446,0.13271,13.012,True,
+10,3,2,1,b,satisficing,solved,32,88,0.073247,11.301,True,
+10,3,2,1,b,moves first,solved,25,58977,0.27797,14.535,True,
+10,3,2,2,a,optimal,solved,21,30,0.089782,11.309,True,34
+10,3,2,2,a,blind,solved,21,2436,0.092158,11.301,True,34
+10,3,2,2,a,satisficing,solved,31,49,0.098371,11.305,True,50
+10,3,2,2,b,optimal,solved,34,421,0.20304,11.441,True,
+10,3,2,2,b,blind,solved,34,19575,0.15824,12.277,True,
+10,3,2,2,b,satisficing,solved,34,85,0.084294,11.305,True,
+10,3,2,2,b,moves first,solved,34,15924,0.15042,12.148,True,
+10,3,2,3,a,optimal,solved,29,94,0.12766,11.195,True,47
+10,3,2,3,a,blind,solved,29,14947,0.1016,11.992,True,47
+10,3,2,3,a,satisficing,solved,43,89,0.048995,11.297,True,71
+10,3,2,3,b,optimal,solved,45,2170,0.67456,11.336,True,
+10,3,2,3,b,blind,solved,45,66124,0.19431,14.473,True,
+10,3,2,3,b,satisficing,solved,67,244,0.069936,11.297,True,
+10,3,2,3,b,moves first,solved,45,67830,0.21034,14.551,True,
+10,3,2,4,a,optimal,solved,17,79,0.078014,11.297,True,25
+10,3,2,4,a,blind,solved,17,8720,0.094266,11.613,True,23
+10,3,2,4,a,satisficing,solved,20,58,0.075059,11.305,True,31
+10,3,2,4,b,optimal,solved,23,367,0.18467,11.305,True,
+10,3,2,4,b,blind,solved,23,21629,0.16367,12.32,True,
+10,3,2,4,b,satisficing,solved,48,315,0.079172,11.305,True,
+10,3,2,4,b,moves first,solved,23,50198,0.18087,14.496,True,
+10,3,2,5,a,optimal,solved,22,203,0.10824,11.301,True,33
+10,3,2,5,a,blind,solved,22,8061,0.093871,11.633,True,33
+10,3,2,5,a,satisficing,solved,30,90,0.06256,11.305,True,53
+10,3,2,5,b,optimal,solved,31,732,0.20381,11.305,True,
+10,3,2,5,b,blind,solved,31,14213,0.086809,12.039,True,
+10,3,2,5,b,satisficing,solved,60,347,0.13968,11.305,True,
+10,3,2,5,b,moves first,solved,31,32623,0.14754,12.887,True,
+10,3,2,6,a,optimal,solved,23,76,0.13052,11.297,True,38
+10,3,2,6,a,blind,solved,23,6794,0.11579,11.613,True,38
+10,3,2,6,a,satisficing,solved,43,308,0.11594,11.305,True,62
+10,3,2,6,b,optimal,solved,36,1440,0.48741,11.43,True,
+10,3,2,6,b,blind,solved,36,55559,0.20659,14.52,True,
+10,3,2,6,b,satisficing,solved,42,156,0.076263,11.301,True,
+10,3,2,6,b,moves first,solved,36,43275,0.20525,13.133,True,
+10,3,2,7,a,optimal,solved,28,136,0.091058,11.297,True,46
+10,3,2,7,a,blind,solved,28,57999,0.27954,14.512,True,46
+10,3,2,7,a,satisficing,solved,54,131,0.079619,11.301,True,90
+10,3,2,7,b,optimal,solved,43,2655,0.83689,11.434,True,
+10,3,2,7,b,blind,solved,43,294811,0.78844,25.551,True,
+10,3,2,7,b,satisficing,solved,49,144,0.12492,11.301,True,
+10,3,2,7,b,moves first,solved,46,310295,0.76023,25.539,True,
+10,3,2,8,a,optimal,solved,5,6,0.098991,11.199,True,9
+10,3,2,8,a,blind,solved,5,51,0.061466,11.168,True,9
+10,3,2,8,a,satisficing,solved,5,6,0.075437,11.297,True,9
+10,3,2,8,b,optimal,solved,9,12,0.055146,11.203,True,
+10,3,2,8,b,blind,solved,9,166,0.058061,11.168,True,
+10,3,2,8,b,satisficing,solved,9,16,0.068611,11.297,True,
+10,3,2,8,b,moves first,solved,9,208,0.051782,11.168,True,
+10,3,2,9,a,optimal,solved,19,697,0.26812,11.309,True,33
+10,3,2,9,a,blind,solved,19,13326,0.15147,12.051,True,33
+10,3,2,9,a,satisficing,solved,23,4522,0.17401,11.844,True,36
+10,3,2,9,b,optimal,solved,30,4270,1.0498,11.586,True,
+10,3,2,9,b,blind,solved,30,63339,0.22854,14.473,True,
+10,3,2,9,b,satisficing,solved,50,1195,0.079216,11.426,True,
+10,3,2,9,b,moves first,solved,33,78130,0.2763,14.859,True,
+10,3,3,0,a,optimal,solved,42,4231,1.6817,11.59,True,63
+10,3,3,0,a,blind,solved,42,817566,2.7773,62.309,True,63
+10,3,3,0,a,satisficing,solved,48,140,0.12489,11.426,True,75
+10,3,3,0,b,optimal,solved,59,50608,16.455,14.734,True,
+10,3,3,0,b,blind,solved,59,2254207,5.4809,118.46,True,
+10,3,3,0,b,satisficing,solved,68,200,0.082068,11.426,True,
+10,3,3,0,b,moves first,solved,59,3489775,8.4467,210.9,True,
+10,3,3,1,a,optimal,solved,31,5537,2.1087,11.828,True,50
+10,3,3,1,a,blind,solved,31,3124600,12.866,213.36,True,50
+10,3,3,1,a,satisficing,solved,67,346,0.052442,11.434,True,118
+10,3,3,1,b,optimal,time,,,0.07,16.301,,
+10,3,3,1,b,blind,time,,,0.047,546.12,,
+10,3,3,1,b,satisficing,solved,74,421,0.11958,11.43,True,
+10,3,3,1,b,moves first,time,,,0.075,501.55,,
+10,3,3,2,a,optimal,solved,25,164,0.24416,11.441,True,36
+10,3,3,2,a,blind,solved,25,192806,0.95292,25.488,True,36
+10,3,3,2,a,satisficing,solved,44,286,0.0955,11.434,True,70
+10,3,3,2,b,optimal,solved,36,2575,1.2134,11.574,True,
+10,3,3,2,b,blind,solved,36,466423,1.5649,40.676,True,
+10,3,3,2,b,satisficing,solved,89,862,0.18085,11.441,True,
+10,3,3,2,b,moves first,solved,36,804109,2.5665,66.223,True,
+10,3,3,3,a,optimal,solved,22,496,0.1623,11.332,True,35
+10,3,3,3,a,blind,solved,22,68988,0.38988,15.203,True,35
+10,3,3,3,a,satisficing,solved,133,11972,0.39195,12.793,True,199
+10,3,3,3,b,optimal,solved,35,6794,2.0848,11.777,True,
+10,3,3,3,b,blind,solved,35,363281,0.77698,36.551,True,
+10,3,3,3,b,satisficing,solved,78,13771,0.2929,12.832,True,
+10,3,3,3,b,moves first,solved,35,403820,0.96607,36.684,True,
+10,3,3,4,a,optimal,solved,29,3111,1.2894,11.703,True,51
+10,3,3,4,a,blind,solved,29,532127,2.148,45.07,True,44
+10,3,3,4,a,satisficing,solved,71,3310,0.12276,11.82,True,120
+10,3,3,4,b,optimal,solved,44,46932,15.699,15.035,True,
+10,3,3,4,b,blind,solved,44,2628488,6.6924,156.37,True,
+10,3,3,4,b,satisficing,solved,77,623,0.076798,11.438,True,
+10,3,3,4,b,moves first,solved,44,2737859,6.9445,152.94,True,
+10,3,3,5,a,optimal,solved,40,21829,7.6528,13.098,True,63
+10,3,3,5,a,blind,solved,40,3389616,11.597,215.16,True,65
+10,3,3,5,a,satisficing,solved,62,228,0.058945,11.309,True,107
+10,3,3,5,b,optimal,time,,,0.051,15.734,,
+10,3,3,5,b,blind,time,,,0.042,471.89,,
+10,3,3,5,b,satisficing,solved,111,1800,0.090705,11.566,True,
+10,3,3,5,b,moves first,time,,,0.043,479.46,,
+10,3,3,6,a,optimal,solved,29,9032,3.6304,12.309,True,44
+10,3,3,6,a,blind,solved,29,1319157,5.4787,80.402,True,44
+10,3,3,6,a,satisficing,solved,43,141,0.051472,11.301,True,70
+10,3,3,6,b,optimal,solved,42,58286,20.841,15.25,True,
+10,3,3,6,b,blind,solved,42,2981467,7.0505,226.87,True,
+10,3,3,6,b,satisficing,solved,75,625,0.063489,11.434,True,
+10,3,3,6,b,moves first,solved,42,5685015,14.954,294.8,True,
+10,3,3,7,a,optimal,time,,,0.041,18.57,,
+10,3,3,7,a,blind,solved,83,1347183,3.9387,69.16,True,132
+10,3,3,7,a,satisficing,solved,143,10547,0.21463,12.676,True,222
+10,3,3,7,b,optimal,time,,,0.045,18.016,,
+10,3,3,7,b,blind,solved,122,5309364,10.143,240.0,True,
+10,3,3,7,b,satisficing,solved,294,105795,2.0862,21.078,True,
+10,3,3,7,b,moves first,solved,122,5471310,12.081,243.95,True,
+10,3,3,8,a,optimal,solved,28,20361,5.5949,13.09,True,48
+10,3,3,8,a,blind,solved,28,712467,2.6464,62.23,True,49
+10,3,3,8,a,satisficing,solved,32,16370,0.31313,13.473,True,55
+10,3,3,8,b,optimal,time,,,0.057,17.996,,
+10,3,3,8,b,blind,solved,43,2543613,6.9493,138.2,True,
+10,3,3,8,b,satisficing,solved,72,13145,0.36524,12.773,True,
+10,3,3,8,b,moves first,solved,43,3248282,8.2698,214.59,True,
+10,3,3,9,a,optimal,solved,36,5247,2.2738,11.906,True,58
+10,3,3,9,a,blind,solved,36,1614022,6.3877,120.1,True,58
+10,3,3,9,a,satisficing,solved,36,124,0.066138,11.438,True,58
+10,3,3,9,b,optimal,time,,,0.056,15.836,,
+10,3,3,9,b,blind,solved,54,7277066,19.654,441.02,True,
+10,3,3,9,b,satisficing,solved,116,1254,0.090973,11.57,True,
+10,3,3,9,b,moves first,solved,54,8242558,22.828,451.89,True,
+10,3,4,0,a,optimal,solved,36,8916,2.8684,12.207,True,61
+10,3,4,0,a,blind,solved,36,2151614,7.0856,127.93,True,61
+10,3,4,0,a,satisficing,solved,42,30001,0.51336,15.191,True,66
+10,3,4,0,b,optimal,time,,,0.048,17.918,,
+10,3,4,0,b,blind,solved,55,9316521,22.332,476.98,True,
+10,3,4,0,b,satisficing,solved,81,415,0.062375,11.301,True,
+10,3,4,0,b,moves first,solved,57,11257436,27.425,523.62,True,
+10,3,4,1,a,optimal,time,,,0.048,18.477,,
+10,3,4,1,a,blind,time,,,0.047,455.72,,
+10,3,4,1,a,satisficing,solved,84,6790,0.16345,12.211,True,132
+10,3,4,1,b,optimal,time,,,0.053,18.008,,
+10,3,4,1,b,blind,time,,,0.054,553.07,,
+10,3,4,1,b,satisficing,solved,107,661,0.076713,11.426,True,
+10,3,4,1,b,moves first,time,,,0.056,530.55,,
+10,3,4,2,a,optimal,solved,25,2023,1.1289,11.594,True,38
+10,3,4,2,a,blind,solved,25,1450445,6.3274,120.49,True,36
+10,3,4,2,a,satisficing,solved,79,8199,0.19703,12.535,True,130
+10,3,4,2,b,optimal,solved,36,21093,9.0892,13.293,True,
+10,3,4,2,b,blind,solved,36,3487464,9.8916,238.18,True,
+10,3,4,2,b,satisficing,solved,93,38847,0.80201,15.562,True,
+10,3,4,2,b,moves first,solved,36,7184985,20.194,439.93,True,
+10,3,4,3,a,optimal,solved,16,93,0.090646,11.305,True,28
+10,3,4,3,a,blind,solved,16,33581,0.18099,14.453,True,28
+10,3,4,3,a,satisficing,solved,114,4554,0.12892,11.949,True,191
+10,3,4,3,b,optimal,solved,26,1310,0.49115,11.461,True,
+10,3,4,3,b,blind,solved,26,163698,0.35983,24.344,True,
+10,3,4,3,b,satisficing,solved,125,3271,0.11374,11.688,True,
+10,3,4,3,b,moves first,solved,26,208406,0.55055,24.43,True,
+10,3,4,4,a,optimal,solved,24,48,0.07648,11.305,True,39
+10,3,4,4,a,blind,solved,24,58803,0.26899,15.023,True,39
+10,3,4,4,a,satisficing,solved,54,186,0.060995,11.301,True,87
+10,3,4,4,b,optimal,solved,35,986,0.45271,11.445,True,
+10,3,4,4,b,blind,solved,35,192942,0.51884,25.355,True,
+10,3,4,4,b,satisficing,solved,61,301,0.071006,11.434,True,
+10,3,4,4,b,moves first,solved,35,248958,0.52007,25.332,True,
+10,3,4,5,a,optimal,time,,,0.046,18.566,,
+10,3,4,5,a,blind,time,,,0.047,454.57,,
+10,3,4,5,a,satisficing,solved,183,426437,6.6873,51.051,True,298
+10,3,4,5,b,optimal,time,,,0.04,18.129,,
+10,3,4,5,b,blind,time,,,0.048,790.71,,
+10,3,4,5,b,satisficing,time,,,0.05,122.37,,
+10,3,4,5,b,moves first,time,,,0.05,532.05,,
+10,3,4,6,a,optimal,solved,30,44047,14.197,14.973,True,50
+10,3,4,6,a,blind,solved,30,4061438,15.573,249.38,True,56
+10,3,4,6,a,satisficing,solved,48,18026,0.33226,13.602,True,77
+10,3,4,6,b,optimal,time,,,0.055,18.211,,
+10,3,4,6,b,blind,time,,,0.068,783.24,,
+10,3,4,6,b,satisficing,solved,119,22147,0.3842,13.766,True,
+10,3,4,6,b,moves first,time,,,0.054,800.19,,
+10,3,4,7,a,optimal,solved,30,1055,0.41508,11.461,True,48
+10,3,4,7,a,blind,solved,30,776357,2.6986,62.797,True,48
+10,3,4,7,a,satisficing,solved,37,29664,0.34909,15.27,True,65
+10,3,4,7,b,optimal,solved,48,56761,16.954,14.77,True,
+10,3,4,7,b,blind,solved,48,3833327,8.5776,216.45,True,
+10,3,4,7,b,satisficing,solved,71,446,0.049737,11.297,True,
+10,3,4,7,b,moves first,solved,48,3465500,7.8123,212.45,True,
+10,3,4,8,a,optimal,solved,36,74964,20.669,18.137,True,59
+10,3,4,8,a,blind,solved,36,6565474,22.738,417.2,True,61
+10,3,4,8,a,satisficing,solved,168,28554,0.4841,14.742,True,288
+10,3,4,8,b,optimal,time,,,0.05,18.367,,
+10,3,4,8,b,blind,time,,,0.051,820.64,,
+10,3,4,8,b,satisficing,solved,80,436,0.089957,11.297,True,
+10,3,4,8,b,moves first,time,,,0.037,561.4,,
+10,3,4,9,a,optimal,time,,,0.033,18.102,,
+10,3,4,9,a,blind,time,,,0.043,484.16,,
+10,3,4,9,a,satisficing,solved,117,12957,0.21712,12.789,True,194
+10,3,4,9,b,optimal,time,,,0.045,15.555,,
+10,3,4,9,b,blind,time,,,0.045,788.19,,
+10,3,4,9,b,satisficing,solved,142,32130,0.4953,14.832,True,
+10,3,4,9,b,moves first,time,,,0.037,790.16,,
+15,1,1,0,a,optimal,solved,16,17,0.14096,11.863,True,23
+15,1,1,0,a,blind,solved,16,148,0.12758,11.535,True,23
+15,1,1,0,a,satisficing,solved,22,28,0.1331,11.906,True,37
+15,1,1,0,b,optimal,solved,21,71,0.20705,12.008,True,
+15,1,1,0,b,blind,solved,21,597,0.14177,11.547,True,
+15,1,1,0,b,satisficing,solved,21,57,0.14754,12.074,True,
+15,1,1,0,b,moves first,solved,21,649,0.14518,11.547,True,
+15,1,1,1,a,optimal,solved,11,12,0.13342,11.867,True,13
+15,1,1,1,a,blind,solved,11,110,0.13167,11.539,True,13
+15,1,1,1,a,satisficing,solved,11,15,0.13333,11.926,True,13
+15,1,1,1,b,optimal,solved,13,14,0.14119,12.012,True,
+15,1,1,1,b,blind,solved,13,348,0.12949,11.652,True,
+15,1,1,1,b,satisficing,solved,13,26,0.14615,12.062,True,
+15,1,1,1,b,moves first,solved,13,457,0.14217,11.652,True,
+15,1,1,2,a,optimal,solved,13,15,0.138,11.84,True,22
+15,1,1,2,a,blind,solved,13,244,0.13016,11.508,True,22
+15,1,1,2,a,satisficing,solved,13,18,0.13005,11.82,True,22
+15,1,1,2,b,optimal,solved,21,88,0.15572,11.98,True,
+15,1,1,2,b,blind,solved,21,1085,0.1263,11.652,True,
+15,1,1,2,b,satisficing,solved,21,45,0.13818,11.918,True,
+15,1,1,2,b,moves first,solved,21,1434,0.13423,11.652,True,
+15,1,1,3,a,optimal,solved,16,17,0.1467,11.879,True,25
+15,1,1,3,a,blind,solved,16,257,0.13966,11.547,True,25
+15,1,1,3,a,satisficing,solved,20,48,0.13944,11.918,True,33
+15,1,1,3,b,optimal,solved,21,68,0.18704,12.02,True,
+15,1,1,3,b,blind,solved,21,1001,0.11801,11.656,True,
+15,1,1,3,b,satisficing,solved,27,78,0.15303,12.047,True,
+15,1,1,3,b,moves first,solved,21,1084,0.1471,11.656,True,
+15,1,1,4,a,optimal,solved,32,239,0.29352,11.871,True,51
+15,1,1,4,a,blind,solved,32,1715,0.1335,11.543,True,51
+15,1,1,4,a,satisficing,solved,66,4772,0.31407,12.324,True,107
+15,1,1,4,b,optimal,solved,47,1484,1.1149,12.145,True,
+15,1,1,4,b,blind,solved,47,8022,0.16665,12.184,True,
+15,1,1,4,b,satisficing,solved,95,1094,0.1923,12.086,True,
+15,1,1,4,b,moves first,solved,47,7867,0.19972,12.051,True,
+15,1,1,5,a,optimal,solved,14,15,0.13764,11.867,True,18
+15,1,1,5,a,blind,solved,14,177,0.12599,11.535,True,18
+15,1,1,5,a,satisficing,solved,14,22,0.12841,11.91,True,18
+15,1,1,5,b,optimal,solved,18,20,0.1508,12.012,True,
+15,1,1,5,b,blind,solved,18,545,0.13445,11.652,True,
+15,1,1,5,b,satisficing,solved,18,34,0.14075,12.078,True,
+15,1,1,5,b,moves first,solved,18,813,0.12774,11.652,True,
+15,1,1,6,a,optimal,solved,21,22,0.15198,11.855,True,28
+15,1,1,6,a,blind,solved,21,189,0.12485,11.52,True,28
+15,1,1,6,a,satisficing,solved,21,27,0.12739,11.961,True,32
+15,1,1,6,b,optimal,solved,28,159,0.23779,11.996,True,
+15,1,1,6,b,blind,solved,28,867,0.13754,11.535,True,
+15,1,1,6,b,satisficing,solved,28,86,0.11604,12.07,True,
+15,1,1,6,b,moves first,solved,28,824,0.13468,11.535,True,
+15,1,1,7,a,optimal,solved,24,36,0.087765,11.375,True,38
+15,1,1,7,a,blind,solved,24,231,0.079713,11.168,True,34
+15,1,1,7,a,satisficing,solved,24,38,0.075221,11.426,True,41
+15,1,1,7,b,optimal,solved,33,220,0.16002,11.434,True,
+15,1,1,7,b,blind,solved,33,928,0.069722,11.297,True,
+15,1,1,7,b,satisficing,solved,38,94,0.085598,11.426,True,
+15,1,1,7,b,moves first,solved,33,1013,0.069288,11.297,True,
+15,1,1,8,a,optimal,solved,8,9,0.14036,11.871,True,12
+15,1,1,8,a,blind,solved,8,72,0.10696,11.539,True,12
+15,1,1,8,a,satisficing,solved,8,11,0.13209,11.91,True,12
+15,1,1,8,b,optimal,solved,10,11,0.13674,12.012,True,
+15,1,1,8,b,blind,solved,10,209,0.14384,11.656,True,
+15,1,1,8,b,satisficing,solved,10,23,0.13882,12.086,True,
+15,1,1,8,b,moves first,solved,10,293,0.16012,11.656,True,
+15,1,1,9,a,optimal,solved,13,19,0.14361,11.879,True,21
+15,1,1,9,a,blind,solved,13,1116,0.14247,11.551,True,21
+15,1,1,9,a,satisficing,solved,27,892,0.19816,11.922,True,39
+15,1,1,9,b,optimal,solved,19,107,0.20497,12.023,True,
+15,1,1,9,b,blind,solved,19,3898,0.15882,11.922,True,
+15,1,1,9,b,satisficing,solved,21,81,0.15044,12.051,True,
+15,1,1,9,b,moves first,solved,19,5056,0.16127,11.922,True,
+15,2,2,0,a,optimal,solved,29,581,0.28928,11.777,True,48
+15,2,2,0,a,blind,solved,29,3711,0.11439,11.621,True,48
+15,2,2,0,a,satisficing,solved,35,444,0.14883,11.758,True,56
+15,2,2,0,b,optimal,solved,42,2826,1.0848,11.922,True,
+15,2,2,0,b,blind,solved,42,17099,0.16025,12.52,True,
+15,2,2,0,b,satisficing,solved,70,199,0.14636,11.902,True,
+15,2,2,0,b,moves first,solved,42,18358,0.17171,12.637,True,
+15,2,2,1,a,optimal,solved,22,191,0.19909,11.781,True,33
+15,2,2,1,a,blind,solved,22,2173,0.12763,11.492,True,33
+15,2,2,1,a,satisficing,solved,66,13363,0.40976,13.852,True,110
+15,2,2,1,b,optimal,solved,29,803,0.38505,11.793,True,
+15,2,2,1,b,blind,solved,29,8093,0.17107,11.941,True,
+15,2,2,1,b,satisficing,solved,31,9416,0.37451,13.211,True,
+15,2,2,1,b,moves first,solved,29,10582,0.15965,12.082,True,
+15,2,2,2,a,optimal,solved,28,569,0.43128,11.797,True,42
+15,2,2,2,a,blind,solved,28,10160,0.15448,12.137,True,44
+15,2,2,2,a,satisficing,solved,46,12711,0.42005,13.965,True,73
+15,2,2,2,b,optimal,solved,40,3797,2.1962,12.07,True,
+15,2,2,2,b,blind,solved,40,40225,0.23243,14.094,True,
+15,2,2,2,b,satisficing,solved,120,10481,0.46249,13.609,True,
+15,2,2,2,b,moves first,solved,40,43912,0.23606,14.203,True,
+15,2,2,3,a,optimal,solved,41,19010,6.8512,13.102,True,66
+15,2,2,3,a,blind,solved,41,162401,0.54763,21.828,True,64
+15,2,2,3,a,satisficing,solved,61,15478,0.4441,14.293,True,98
+15,2,2,3,b,optimal,time,,,0.117,16.848,,
+15,2,2,3,b,blind,solved,58,573440,1.5376,49.906,True,
+15,2,2,3,b,satisficing,solved,158,18780,0.55896,14.785,True,
+15,2,2,3,b,moves first,solved,58,761179,2.1413,57.191,True,
+15,2,2,4,a,optimal,solved,48,19014,3.6044,12.523,True,78
+15,2,2,4,a,blind,solved,48,149722,0.37604,19.094,True,78
+15,2,2,4,a,satisficing,solved,70,4186,0.15185,11.852,True,109
+15,2,2,4,b,optimal,solved,70,111141,28.937,18.629,True,
+15,2,2,4,b,blind,solved,70,736271,1.5507,46.914,True,
+15,2,2,4,b,satisficing,solved,96,69873,1.2582,19.188,True,
+15,2,2,4,b,moves first,solved,70,697041,1.4744,44.59,True,
+15,2,2,5,a,optimal,solved,36,2094,0.77728,11.934,True,58
+15,2,2,5,a,blind,solved,36,19010,0.17434,12.77,True,58
+15,2,2,5,a,satisficing,solved,58,2822,0.19962,12.156,True,88
+15,2,2,5,b,optimal,solved,54,21248,7.476,13.203,True,
+15,2,2,5,b,blind,solved,54,137565,0.45207,20.805,True,
+15,2,2,5,b,satisficing,solved,61,11409,0.41196,13.633,True,
+15,2,2,5,b,moves first,solved,54,97216,0.36849,17.426,True,
+15,2,2,6,a,optimal,solved,11,99,0.16895,11.805,True,19
+15,2,2,6,a,blind,solved,11,743,0.143,11.496,True,19
+15,2,2,6,a,satisficing,solved,29,4830,0.25513,12.617,True,48
+15,2,2,6,b,optimal,solved,19,551,0.33092,11.82,True,
+15,2,2,6,b,blind,solved,19,4078,0.14199,11.773,True,
+15,2,2,6,b,satisficing,solved,58,1981,0.21198,12.062,True,
+15,2,2,6,b,moves first,solved,19,4657,0.14528,11.773,True,
+15,2,2,7,a,optimal,solved,28,9951,4.0509,12.758,True,46
+15,2,2,7,a,blind,solved,28,118715,0.45042,19.977,True,46
+15,2,2,7,a,satisficing,solved,34,7512,0.28355,13.043,True,64
+15,2,2,7,b,optimal,time,,,0.115,16.461,,
+15,2,2,7,b,blind,solved,46,936369,2.7142,74.25,True,
+15,2,2,7,b,satisficing,solved,62,11621,0.41191,13.465,True,
+15,2,2,7,b,moves first,solved,46,637626,1.8506,49.707,True,
+15,2,2,8,a,optimal,solved,26,31745,13.999,14.648,True,40
+15,2,2,8,a,blind,solved,26,320796,1.0037,33.805,True,40
+15,2,2,8,a,satisficing,solved,40,7221,0.29817,12.977,True,78
+15,2,2,8,b,optimal,time,,,0.134,17.125,,
+15,2,2,8,b,blind,solved,40,1607906,4.6871,141.43,True,
+15,2,2,8,b,satisficing,solved,78,11327,0.39736,13.723,True,
+15,2,2,8,b,moves first,solved,40,1456087,4.4845,101.94,True,
+15,2,2,9,a,optimal,solved,34,3042,0.92922,12.027,True,52
+15,2,2,9,a,blind,solved,34,20623,0.16836,12.688,True,48
+15,2,2,9,a,satisficing,solved,42,11074,0.32317,13.457,True,69
+15,2,2,9,b,optimal,solved,48,12359,3.5799,12.805,True,
+15,2,2,9,b,blind,solved,48,94399,0.35429,17.199,True,
+15,2,2,9,b,satisficing,solved,66,13268,0.40083,13.77,True,
+15,2,2,9,b,moves first,solved,48,105527,0.37646,19.074,True,
+15,3,2,0,a,optimal,solved,21,48,0.15169,11.801,True,31
+15,3,2,0,a,blind,solved,21,3096,0.14046,11.762,True,31
+15,3,2,0,a,satisficing,solved,23,34,0.12181,11.781,True,31
+15,3,2,0,b,optimal,solved,27,184,0.21389,11.816,True,
+15,3,2,0,b,blind,solved,27,6505,0.12162,12.035,True,
+15,3,2,0,b,satisficing,solved,29,77,0.11317,11.797,True,
+15,3,2,0,b,moves first,solved,27,12447,0.13608,12.176,True,
+15,3,2,1,a,optimal,solved,32,136,0.19975,11.824,True,45
+15,3,2,1,a,blind,solved,32,12563,0.17503,12.555,True,49
+15,3,2,1,a,satisficing,solved,46,170,0.11238,11.809,True,72
+15,3,2,1,b,optimal,solved,41,601,0.53233,11.965,True,
+15,3,2,1,b,blind,solved,41,38573,0.21307,14.035,True,
+15,3,2,1,b,satisficing,solved,56,320,0.12868,11.906,True,
+15,3,2,1,b,moves first,solved,41,54847,0.24143,15.754,True,
+15,3,2,2,a,optimal,solved,30,123,0.25143,11.801,True,39
+15,3,2,2,a,blind,solved,30,112337,0.74283,19.758,True,39
+15,3,2,2,a,satisficing,solved,42,68,0.1237,11.781,True,64
+15,3,2,2,b,optimal,solved,39,922,1.0219,11.941,True,
+15,3,2,2,b,blind,solved,39,253990,0.95341,29.0,True,
+15,3,2,2,b,satisficing,solved,56,220,0.11807,11.797,True,
+15,3,2,2,b,moves first,solved,39,489276,1.6384,42.68,True,
+15,3,2,3,a,optimal,solved,21,54,0.16818,11.816,True,31
+15,3,2,3,a,blind,solved,21,5365,0.15053,11.922,True,31
+15,3,2,3,a,satisficing,solved,37,160,0.1138,11.801,True,55
+15,3,2,3,b,optimal,solved,29,511,0.4151,11.961,True,
+15,3,2,3,b,blind,solved,29,24594,0.21305,13.621,True,
+15,3,2,3,b,satisficing,solved,33,132,0.13738,11.91,True,
+15,3,2,3,b,moves first,solved,29,27277,0.20911,13.66,True,
+15,3,2,4,a,optimal,solved,21,68,0.15074,11.609,True,36
+15,3,2,4,a,blind,solved,21,9747,0.16153,12.098,True,36
+15,3,2,4,a,satisficing,solved,48,156,0.11331,11.738,True,80
+15,3,2,4,b,optimal,solved,33,950,0.70644,11.766,True,
+15,3,2,4,b,blind,solved,33,41615,0.2352,14.227,True,
+15,3,2,4,b,satisficing,solved,46,251,0.12763,11.754,True,
+15,3,2,4,b,moves first,solved,33,43279,0.23201,14.141,True,
+15,3,2,5,a,optimal,solved,28,1823,1.2239,11.918,True,42
+15,3,2,5,a,blind,solved,28,73200,0.43698,17.078,True,42
+15,3,2,5,a,satisficing,solved,34,194,0.10722,11.77,True,54
+15,3,2,5,b,optimal,solved,42,20232,12.587,13.363,True,
+15,3,2,5,b,blind,solved,42,388922,1.4128,44.555,True,
+15,3,2,5,b,satisficing,solved,44,569,0.15202,11.781,True,
+15,3,2,5,b,moves first,solved,42,390097,1.3528,36.285,True,
+15,3,2,6,a,optimal,solved,31,266,0.35415,11.812,True,52
+15,3,2,6,a,blind,solved,31,40278,0.34242,14.18,True,52
+15,3,2,6,a,satisficing,solved,64,142,0.13891,11.793,True,101
+15,3,2,6,b,optimal,solved,48,5901,4.8179,12.215,True,
+15,3,2,6,b,blind,solved,48,220908,0.85248,28.102,True,
+15,3,2,6,b,satisficing,solved,80,294,0.15266,11.895,True,
+15,3,2,6,b,moves first,solved,48,181040,0.61638,22.621,True,
+15,3,2,7,a,optimal,solved,36,1759,1.293,11.918,True,54
+15,3,2,7,a,blind,solved,36,119616,0.63317,20.031,True,54
+15,3,2,7,a,satisficing,solved,78,2142,0.19281,12.031,True,118
+15,3,2,7,b,optimal,solved,52,17605,11.882,13.109,True,
+15,3,2,7,b,blind,solved,52,400144,1.3965,43.957,True,
+15,3,2,7,b,satisficing,solved,124,3999,0.2616,12.168,True,
+15,3,2,7,b,moves first,solved,52,493596,1.5709,43.953,True,
+15,3,2,8,a,optimal,solved,44,176,0.27818,11.781,True,72
+15,3,2,8,a,blind,solved,44,41091,0.32616,13.883,True,72
+15,3,2,8,a,satisficing,solved,86,1714,0.178,11.887,True,136
+15,3,2,8,b,optimal,solved,60,2330,2.0842,11.926,True,
+15,3,2,8,b,blind,solved,60,153375,0.60182,21.25,True,
+15,3,2,8,b,satisficing,solved,70,264,0.13999,11.773,True,
+15,3,2,8,b,moves first,solved,60,191778,0.68275,22.828,True,
+15,3,2,9,a,optimal,solved,23,325,0.44066,11.965,True,36
+15,3,2,9,a,blind,solved,23,104942,0.77597,20.199,True,36
+15,3,2,9,a,satisficing,solved,33,74,0.141,11.891,True,50
+15,3,2,9,b,optimal,solved,32,2121,2.1664,12.109,True,
+15,3,2,9,b,blind,solved,32,301329,1.2999,33.414,True,
+15,3,2,9,b,satisficing,solved,53,214,0.14407,11.922,True,
+15,3,2,9,b,moves first,solved,32,462740,1.7012,44.578,True,
+15,3,3,0,a,optimal,solved,43,6982,7.0341,12.273,True,67
+15,3,3,0,a,blind,solved,43,2877166,15.539,251.86,True,69
+15,3,3,0,a,satisficing,solved,88,6063,0.28173,12.391,True,137
+15,3,3,0,b,optimal,time,,,0.122,13.867,,
+15,3,3,0,b,blind,solved,63,8482032,27.998,559.79,True,
+15,3,3,0,b,satisficing,solved,141,25999,1.0392,14.582,True,
+15,3,3,0,b,moves first,time,,,0.156,570.45,,
+15,3,3,1,a,optimal,solved,42,7835,8.4555,12.566,True,63
+15,3,3,1,a,blind,solved,42,4331188,24.986,338.03,True,63
+15,3,3,1,a,satisficing,solved,76,18775,0.73552,14.445,True,121
+15,3,3,1,b,optimal,time,,,0.118,14.238,,
+15,3,3,1,b,blind,solved,55,7856543,26.831,576.77,True,
+15,3,3,1,b,satisficing,solved,75,595,0.14594,11.785,True,
+15,3,3,1,b,moves first,time,,,0.129,587.36,,
+15,3,3,2,a,optimal,time,,,0.125,14.719,,
+15,3,3,2,a,blind,time,,,0.129,355.95,,
+15,3,3,2,a,satisficing,solved,140,29337,1.1833,16.117,True,222
+15,3,3,2,b,optimal,time,,,0.138,14.098,,
+15,3,3,2,b,blind,time,,,0.133,549.13,,
+15,3,3,2,b,satisficing,solved,200,16414,0.71515,14.031,True,
+15,3,3,2,b,moves first,time,,,0.136,592.66,,
+15,3,3,3,a,optimal,time,,,0.112,14.148,,
+15,3,3,3,a,blind,time,,,0.121,359.58,,
+15,3,3,3,a,satisficing,solved,166,30759,1.0065,16.434,True,270
+15,3,3,3,b,optimal,time,,,0.116,14.039,,
+15,3,3,3,b,blind,time,,,0.178,551.79,,
+15,3,3,3,b,satisficing,solved,284,16249,0.80413,13.988,True,
+15,3,3,3,b,moves first,time,,,0.156,530.82,,
+15,3,3,4,a,optimal,solved,35,1023,1.2142,11.926,True,50
+15,3,3,4,a,blind,solved,35,448062,2.62,45.355,True,50
+15,3,3,4,a,satisficing,solved,85,2425,0.31354,12.039,True,135
+15,3,3,4,b,optimal,solved,46,9701,9.4797,12.691,True,
+15,3,3,4,b,blind,solved,46,1441946,5.2974,105.26,True,
+15,3,3,4,b,satisficing,solved,66,470,0.20089,11.793,True,
+15,3,3,4,b,moves first,solved,46,2176943,7.2862,152.81,True,
+15,3,3,5,a,optimal,solved,44,2434,2.5613,12.055,True,68
+15,3,3,5,a,blind,solved,44,943841,5.8604,80.148,True,68
+15,3,3,5,a,satisficing,solved,80,16338,0.76063,14.137,True,121
+15,3,3,5,b,optimal,time,,,0.183,14.109,,
+15,3,3,5,b,blind,solved,62,3617903,12.83,269.0,True,
+15,3,3,5,b,satisficing,solved,74,555,0.19669,11.918,True,
+15,3,3,5,b,moves first,solved,62,4080791,13.386,279.54,True,
+15,3,3,6,a,optimal,solved,24,509,0.46157,11.773,True,45
+15,3,3,6,a,blind,solved,24,132747,0.91445,21.957,True,45
+15,3,3,6,a,satisficing,solved,58,471,0.22915,11.75,True,98
+15,3,3,6,b,optimal,solved,41,26453,18.198,13.996,True,
+15,3,3,6,b,blind,solved,41,1312798,4.3297,102.84,True,
+15,3,3,6,b,satisficing,solved,78,462,0.14724,11.762,True,
+15,3,3,6,b,moves first,solved,41,753462,2.4335,59.41,True,
+15,3,3,7,a,optimal,solved,46,21992,14.393,13.805,True,72
+15,3,3,7,a,blind,solved,46,1846355,9.2463,137.48,True,72
+15,3,3,7,a,satisficing,solved,70,20809,0.84384,14.441,True,116
+15,3,3,7,b,optimal,time,,,0.155,14.355,,
+15,3,3,7,b,blind,solved,63,5066367,15.549,316.34,True,
+15,3,3,7,b,satisficing,solved,124,16352,0.7151,13.641,True,
+15,3,3,7,b,moves first,solved,63,8746228,26.53,535.18,True,
+15,3,3,8,a,optimal,solved,44,5807,7.2591,12.504,True,63
+15,3,3,8,a,blind,time,,,0.154,358.67,,
+15,3,3,8,a,satisficing,solved,52,198,0.2447,11.805,True,78
+15,3,3,8,b,optimal,time,,,0.193,14.137,,
+15,3,3,8,b,blind,time,,,0.169,566.6,,
+15,3,3,8,b,satisficing,solved,99,672,0.17824,11.902,True,
+15,3,3,8,b,moves first,time,,,0.152,581.83,,
+15,3,3,9,a,optimal,time,,,0.148,13.922,,
+15,3,3,9,a,blind,time,,,0.14,319.23,,
+15,3,3,9,a,satisficing,solved,76,183,0.24455,11.754,True,119
+15,3,3,9,b,optimal,time,,,0.229,13.883,,
+15,3,3,9,b,blind,time,,,0.23,532.29,,
+15,3,3,9,b,satisficing,solved,136,671,0.22242,11.762,True,
+15,3,3,9,b,moves first,time,,,0.243,547.24,,

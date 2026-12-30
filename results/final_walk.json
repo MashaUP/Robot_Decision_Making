@@ -1,0 +1,18 @@
+{
+  "task": "walk",
+  "hidden": [
+    512,
+    512
+  ],
+  "activation": "tanh",
+  "lr": 0.001,
+  "batch": 512,
+  "epochs": 100,
+  "weight_decay": 0.0,
+  "loss": "mse",
+  "augment": false,
+  "inputs": "raw",
+  "use_params": true,
+  "sigma": 0.15,
+  "seed": 2
+}

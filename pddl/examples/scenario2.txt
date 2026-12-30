@@ -1,0 +1,12 @@
+# 5x5, scenario 2 (several boxes, one target that removes them), 2 boxes, seed 0
+map
+S....
+.B...
+##O#.
+.B.#.
+.....
+
+facing
+e
+
+plan

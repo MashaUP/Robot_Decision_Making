@@ -1,0 +1,14 @@
+{
+  "plan": "maze_reference",
+  "plan_length": 12,
+  "model": "walk",
+  "runs": 100,
+  "solved": 1.0,
+  "ci": [
+    0.963005192523998,
+    0.9999999999999998
+  ],
+  "seconds": 51.51359999999908,
+  "actions_ok": 1200,
+  "actions_tried": 1200
+}

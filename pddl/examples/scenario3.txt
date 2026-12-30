@@ -1,0 +1,12 @@
+# 5x5, scenario 3 (as many boxes as targets), 3 boxes, seed 5
+map
+..TS.
+.B...
+T..B.
+..B.T
+.....
+
+facing
+n
+
+plan

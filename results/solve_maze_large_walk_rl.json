@@ -1,0 +1,14 @@
+{
+  "plan": "maze_large",
+  "plan_length": 15,
+  "model": "walk_rl",
+  "runs": 100,
+  "solved": 0.99,
+  "ci": [
+    0.9455124752390653,
+    0.9982326134344527
+  ],
+  "seconds": 31.009696969696485,
+  "actions_ok": 1487,
+  "actions_tried": 1488
+}

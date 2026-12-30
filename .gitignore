@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# the data sets of the course are not ours to distribute
+data/*
+!data/README.md
+
+# written by MuJoCo
+MUJOCO_LOG.TXT
+
+.env
+.DS_Store
+.vscode/

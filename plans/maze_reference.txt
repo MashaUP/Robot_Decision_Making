@@ -1,0 +1,17 @@
+# The 9x9 maze of the assignment. The shortest way has 12 moves.
+
+map
+#########
+#S......#
+#.#.###.#
+#...#...#
+#.#.#.###
+#...#...#
+#.#.#.#.#
+#......G#
+#########
+
+plan
+e e
+s s s s s s
+e e e e

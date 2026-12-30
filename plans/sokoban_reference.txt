@@ -1,0 +1,20 @@
+# The reference instance of the assignment (5x5, two boxes, any box on any target).
+# With these actions no plan is shorter than 20 steps.
+
+map
+...T.
+.B...
+.S.#.
+.B.T.
+....#
+
+facing
+e
+
+plan
+turn_left_90 f                      # first box one cell to the north
+turn_left_90 f turn_right_90 f      # around it, to its west side
+turn_right_90 f f                   # two cells to the east: on its target
+turn_left_90 turn_left_90 f f       # back along the north side
+turn_left_90 f f f                  # down to the row of the second box
+turn_left_90 f f                    # two cells to the east: on its target

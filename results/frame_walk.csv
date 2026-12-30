@@ -1,0 +1,5 @@
+frame,sigma,success,ci_low,ci_high,seconds,error_cm,ten_cells
+"torso, as in the data",0.0,0.972,0.9536,0.9832,2.8315,3.0671,0.0033
+"torso, as in the data",0.15,0.998,0.9888,0.9996,3.571,2.0336,0.9967
+"inertia, as in the notebook",0.0,0.036,0.0229,0.0562,3.3956,47.2354,0.0
+"inertia, as in the notebook",0.15,0.974,0.956,0.9847,5.5529,2.9803,0.3067

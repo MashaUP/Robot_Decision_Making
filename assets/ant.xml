@@ -1,0 +1,94 @@
+<!-- The Ant of the course notebook (MLHW2_2026_ant.ipynb).
+     Bodies, contacts, motors and time step are the original ones; the lights are not. -->
+<mujoco model="ant">
+  <compiler autolimits="true"/>
+  <option integrator="implicitfast" timestep="0.01"/>
+
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+    <quality shadowsize="4096"/>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.35 0.35 0.35" specular="0 0 0"/>
+    <map znear="0.005" shadowclip="2"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="flat" rgb1="0.93 0.94 0.96" rgb2="0.93 0.94 0.96" width="64" height="64"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.3 0.3 0.4" rgb2="0.4 0.4 0.6" width="300" height="300" mark="edge" markrgb=".9 .9 .9"/>
+    <material name="grid_mat" texture="grid" texrepeat="1 1" texuniform="true"/>
+  </asset>
+
+  <worldbody>
+    <light directional="true" pos="0 0 5" dir="0.3 0.4 -1" diffuse=".5 .5 .5" specular="0 0 0"/>
+    <!-- The two planes of the notebook hold the robot. The third is only painted: it is half a
+         cell away, so that its lines are the borders of the cells. -->
+    <geom type="plane" size="10 10 0.1" rgba="0 0 0 0"/>
+    <geom name="floor" type="plane" size="10 10 0.1" rgba="0 0 0 0" condim="3" friction="1.0 0.001 0.001"/>
+    <geom name="grid" type="plane" pos="0.5 0.5 0" size="20 20 0.1" material="grid_mat" contype="0" conaffinity="0"/>
+
+    <body name="ant" pos="0 0 0.1" euler="0 0 0">
+      <geom name="ant_geom" pos="0 0 0" size="0.05" type="sphere" rgba="1 0 0 1" density="1500"/>
+      <geom name="eye1_geom" pos="0.04375 0.02 0.025" size="0.0125" type="sphere" rgba="0 0 0 1" mass="1e-06"/>
+      <geom name="eye2_geom" pos="0.04375 -0.02 0.025" size="0.0125" type="sphere" rgba="0 0 0 1" mass="1e-06"/>
+      <joint armature="0" damping="0" limited="false" margin="0.01" name="ant_freejoint" pos="0 0 0" type="free"/>
+      <body name="front_left_leg" pos="0 0 0">
+        <geom fromto="0.0 0.0 0.0 0.04 0.04 0.0" name="aux_1_geom" size="0.02" type="capsule"/>
+        <body name="aux_1" pos="0.04 0.04 0">
+          <joint axis="0 0 1" name="hip_fl" pos="0.0 0.0 0.0" limited="true" range="-30 30" type="hinge"/>
+          <geom fromto="0.0 0.0 0.0 0.04 0.04 0.0" name="fl_leg_geom" size="0.02" type="capsule"/>
+          <body pos="0.04 0.04 0" euler="0 0 0">
+            <joint axis="1 -1 0" name="ankle_fl" pos="0.0 0.0 0.0" limited="true" range="0 60" type="hinge"/>
+            <geom pos="0.0 0.0 -0.04" euler="0 0 0" name="fl_ankle_geom" size="0.02 0.04" type="capsule"/>
+            <geom pos="0.0 0.0 -0.081" name="fl_tip" size="0.02" type="sphere" rgba="0 0 0 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="front_right_leg" pos="0 0 0">
+        <geom fromto="0.0 0.0 0.0 0.04 -0.04 0.0" name="aux_2_geom" size="0.02" type="capsule"/>
+        <body name="aux_2" pos="0.04 -0.04 0">
+          <joint axis="0 0 1" name="hip_fr" pos="0.0 0.0 0.0" limited="true" range="-30 30" type="hinge"/>
+          <geom fromto="0.0 0.0 0.0 0.04 -0.04 0.0" name="fr_leg_geom" size="0.02" type="capsule"/>
+          <body pos="0.04 -0.04 0" euler="0 0 0">
+            <joint axis="-1 -1 0" name="ankle_fr" pos="0.0 0.0 0.0" limited="true" range="0 60" type="hinge"/>
+            <geom pos="0.0 0.0 -0.04" euler="0 0 0" name="fr_ankle_geom" size="0.02 0.04" type="capsule"/>
+            <geom pos="0.0 0.0 -0.081" name="fr_tip" size="0.02" type="sphere" rgba="0 0 0 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="back_left_leg" pos="0 0 0">
+        <geom fromto="0.0 0.0 0.0 -0.04 0.04 0.0" name="aux_3_geom" size="0.02" type="capsule"/>
+        <body name="aux_3" pos="-0.04 0.04 0">
+          <joint axis="0 0 1" name="hip_bl" pos="0.0 0.0 0.0" limited="true" range="-30 30" type="hinge"/>
+          <geom fromto="0.0 0.0 0.0 -0.04 0.04 0.0" name="bl_leg_geom" size="0.02" type="capsule"/>
+          <body pos="-0.04 0.04 0" euler="0 0 0">
+            <joint axis="1 1 0" name="ankle_bl" pos="0.0 0.0 0.0" limited="true" range="0 60" type="hinge"/>
+            <geom pos="0.0 0.0 -0.04" euler="0 0 0" name="bl_ankle_geom" size="0.02 0.04" type="capsule"/>
+            <geom pos="0.0 0.0 -0.081" name="bl_tip" size="0.02" type="sphere" rgba="0 0 0 1"/>
+          </body>
+        </body>
+      </body>
+      <body name="back_right_leg" pos="0 0 0">
+        <geom fromto="0.0 0.0 0.0 -0.04 -0.04 0.0" name="aux_4_geom" size="0.02" type="capsule"/>
+        <body name="aux_4" pos="-0.04 -0.04 0">
+          <joint axis="0 0 1" name="hip_br" pos="0.0 0.0 0.0" limited="true" range="-30 30" type="hinge"/>
+          <geom fromto="0.0 0.0 0.0 -0.04 -0.04 0.0" name="br_leg_geom" size="0.02" type="capsule"/>
+          <body pos="-0.04 -0.04 0" euler="0 0 0">
+            <joint axis="-1 1 0" name="ankle_br" pos="0.0 0.0 0.0" limited="true" range="0 60" type="hinge"/>
+            <geom pos="0.0 0.0 -0.04" euler="0 0 0" name="br_ankle_geom" size="0.02 0.04" type="capsule"/>
+            <geom pos="0.0 0.0 -0.081" name="br_tip" size="0.02" type="sphere" rgba="0 0 0 1"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <motor name="eff0" joint="hip_fl" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff1" joint="ankle_fl" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff2" joint="hip_fr" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff3" joint="ankle_fr" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff4" joint="hip_bl" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff5" joint="ankle_bl" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff6" joint="hip_br" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+    <motor name="eff7" joint="ankle_br" ctrllimited="true" ctrlrange="-1.0 1.0" gear="1.0"/>
+  </actuator>
+</mujoco>

@@ -1,0 +1,14 @@
+{
+  "plan": "sokoban_reference",
+  "plan_length": 20,
+  "model": "push",
+  "runs": 100,
+  "solved": 1.0,
+  "ci": [
+    0.963005192523998,
+    0.9999999999999998
+  ],
+  "seconds": 68.90039999999958,
+  "actions_ok": 2000,
+  "actions_tried": 2000
+}
